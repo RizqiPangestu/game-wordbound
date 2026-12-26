@@ -1,0 +1,404 @@
+src/art3d/merge.ts
+  s_55b60d7515c33d::t_5f8d4c52e533f8 1-151
+tsconfig.json
+  s_e600f60aba0da0::t_f7452cb7aad57d 1-4
+tsconfig.app.json
+  s_e600f60aba0da0::t_be45d6e90ce1a8 1-18
+src/art3d/models/heroes/orin.tsx
+  s_55b60d7515c33d::t_17d8ea9cde5ea1 2-3
+  s_55b60d7515c33d::t_3de10fa42e1614 46,57-58
+  s_55b60d7515c33d::t_f37bf9bfaf0661 79,107,121,130-131
+  s_55b60d7515c33d::t_e21852c89a3694 15,27,31,37,44,47-49,52-53,100
+  s_55b60d7515c33d::t_fb2e87ce5794b3 1,4,6-7,10-14,16-26,28-30,32-36,38-43,45,50-51,54-56,59-78,80-82,85-99,101-106,108-112,114-115,117-120,122,124,127-128,136-139
+  s_55b60d7515c33d::t_1738264ad04ab3 5,8-9,83-84,113,116,123,125-126,129,132-135
+src/components/art/heroes.tsx
+  s_e600f60aba0da0::t_0868d5cf583b64 1-194
+src/components/battle/fx.tsx
+  s_55b60d7515c33d::t_520c784cf3de82 1-269
+src/components/Bag.tsx
+  s_e600f60aba0da0::t_e06eb773c58bf7 1-255
+src/components/BattleScreen.tsx
+  s_55b60d7515c33d::t_aec41ef490afc4 505
+  s_55b60d7515c33d::t_520c784cf3de82 1-504,506-510,513-530,547-769
+  s_55b60d7515c33d::t_24c2afa78454c3 511-512,531-546
+src/lib/save.ts
+  s_e600f60aba0da0::t_977ad8296f36b9 1-190
+src/lib/combat.ts
+  s_e600f60aba0da0::t_8458f2aa989fd8 1-742
+src/components/art/bg-frost.tsx
+  s_e600f60aba0da0::t_d0398b8c522d0d 1-61
+src/art3d/models/heroes/bodo.tsx
+  s_55b60d7515c33d::t_fb2e87ce5794b3 1,4,6-25,27,29-30,33-41,43-44,46,48,50,53-57,61-65,68-75,78-79,85-86,89,93-99,101-104,106-109,111-114,119,123,127-128,131-134,138-140,143-144,150,152-155,157-167
+  s_55b60d7515c33d::t_f37bf9bfaf0661 110,115,125,130,135,142
+  s_55b60d7515c33d::t_e21852c89a3694 26,28,31-32,42,45,47,49,51-52,58-60,66-67,100
+  s_55b60d7515c33d::t_17d8ea9cde5ea1 2-3
+  s_55b60d7515c33d::t_1738264ad04ab3 5,76-77,80-84,87-88,90-92,105,116-118,120-122,124,126,129,136-137,141,145-149,151,156
+src/art3d/models/volcano.tsx
+  s_55b60d7515c33d::t_52de5db65b67a2 1-150,152-158
+  s_55b60d7515c33d::t_4856796db62d0d 151
+src/art3d/Stage.tsx
+  s_55b60d7515c33d::t_72868f26fe33f1 17
+  s_55b60d7515c33d::t_520c784cf3de82 38
+  s_55b60d7515c33d::t_3ac0c51ab7d61b 22,41-43,70-71,76-81,85
+  s_55b60d7515c33d::t_abbcf39c24f97f 31-32,49,52,98,114,139,153
+  s_e600f60aba0da0::t_0f76a472659d96 99-109
+  s_e600f60aba0da0::t_751c482595d91b 1-16,18-21,23-28,33-37,39-40,44-48,50-51,53-69,72-75,82-84,86-92,94-97,110-113,115-138,140-152,154-165
+  s_55b60d7515c33d::t_1738264ad04ab3 29-30,93
+src/components/art/enemies-pirates.tsx
+  s_e600f60aba0da0::t_d6d160ff6bf6f9 1-151
+src/art3d/models/gotham.tsx
+  s_55b60d7515c33d::t_cac15b1acc2dea 1-151
+package-lock.json
+  s_e600f60aba0da0::t_aff067bf44a8be 1-3840
+src/art3d/models/castle.tsx
+  s_55b60d7515c33d::t_52de5db65b67a2 1-103,105-178
+  s_55b60d7515c33d::t_e185c28f9035fe 104
+src/components/art/enemies-castle.tsx
+  s_e600f60aba0da0::t_4615052abf3cc1 1-155
+src/index.css
+  s_e600f60aba0da0::t_288a749989394b 1-13
+src/components/ui.tsx
+  s_e600f60aba0da0::t_d1ab59a07f29c8 1-125
+src/components/art/enemies-greek.tsx
+  s_e600f60aba0da0::t_2514184ae0f718 1-209
+src/art3d/models/clockwork.tsx
+  s_55b60d7515c33d::t_cac15b1acc2dea 1-137,139-182
+  s_55b60d7515c33d::t_e185c28f9035fe 138
+src/lib/shop.ts
+  h_691f31855c0833 1-54
+src/components/battle/LiveActor.tsx
+  s_55b60d7515c33d::t_520c784cf3de82 1-82
+src/components/Shop.tsx
+  s_e600f60aba0da0::t_a53ab4d2cea179 1-136
+src/components/art/enemies-neon.tsx
+  s_e600f60aba0da0::t_064b8848cfaf3a 1-252
+src/lib/audio.ts
+  s_e600f60aba0da0::t_bec6893eaa9ea8 1-729
+index.html
+  s_e600f60aba0da0::t_0a2d7749db87e4 1-17
+src/lib/charms.ts
+  s_e600f60aba0da0::t_16c5fc5845e8e8 1-159
+src/components/pvp/PvpLobby.tsx
+  s_e600f60aba0da0::t_13b7131e415f3f 1-341
+scripts/build-id-words.mjs
+  s_e600f60aba0da0::t_f4096f58313efa 1-92
+src/components/art/bg-sky.tsx
+  s_e600f60aba0da0::t_f11a566100eb64 1-92
+src/art3d/models/pets.tsx
+  s_55b60d7515c33d::t_3de10fa42e1614 1-5
+  s_e600f60aba0da0::t_292266336dfa40 6
+package.json
+  s_e600f60aba0da0::t_4a1a1b04d86da9 1-42
+src/components/art/enemies-gotham.tsx
+  s_e600f60aba0da0::t_e86259412449b9 1-212
+src/components/art/enemies-candy.tsx
+  s_e600f60aba0da0::t_1c8ba83a7880cb 1-209
+src/lib/types.ts
+  s_e600f60aba0da0::t_24695bc6178c38 1-249
+src/components/art/bg-volcano.tsx
+  s_e600f60aba0da0::t_79a96b332c6c47 1-67
+src/components/art/Backgrounds.tsx
+  s_e600f60aba0da0::t_941d2ed85a7ab0 1-338
+src/art3d/models/heroes/bruna.tsx
+  s_55b60d7515c33d::t_3de10fa42e1614 27
+  s_55b60d7515c33d::t_fb2e87ce5794b3 3,5-6,10-14,16-22,24-26,30-35,37,39-40,45,48-50,52-57,60-63,66-72,74-95,97,103-104,108-110,113-115,117-118,123,130-132,135-137,140,142,144-147
+  s_55b60d7515c33d::t_e21852c89a3694 15,23,28-29,36,38,41-44,46-47,51,58-59,64-65,73
+  s_55b60d7515c33d::t_f37bf9bfaf0661 139
+  s_55b60d7515c33d::t_17d8ea9cde5ea1 1-2
+  s_55b60d7515c33d::t_1738264ad04ab3 4,7-9,96,98-102,105-107,111-112,116,119-122,124-129,133-134,138,141,143
+src/components/art/bg-abyss.tsx
+  s_e600f60aba0da0::t_84c99d3bdca65a 1-77
+src/lib/attributes.ts
+  s_e600f60aba0da0::t_e5aaca30f01a3f 1-75
+src/art3d/models/abyss.tsx
+  s_55b60d7515c33d::t_e185c28f9035fe 39
+  s_55b60d7515c33d::t_52de5db65b67a2 1-38,40-152
+src/components/art/parts.tsx
+  s_e600f60aba0da0::t_87ab4fcb8d10d4 1-80
+src/art3d/models/jungle.tsx
+  s_55b60d7515c33d::t_520c784cf3de82 16-38,84,88-109,127-132,140-151,182-186,199-223
+  s_55b60d7515c33d::t_8de5a17ed038db 70-71
+  s_55b60d7515c33d::t_537655f6d74657 1,15,39,62-69,72,83,85-87,110,126,133,139,152,165-167,173-181,187,197-198,224
+  s_e600f60aba0da0::t_3d50500b9a5503 2-14,40-61,73-82,111-125,134-138,153-164,168-172,188-196,225-229
+src/components/art/enemies-graveyard.tsx
+  s_e600f60aba0da0::t_0f79698212d0f1 1-138
+src/art3d/registry.tsx
+  s_55b60d7515c33d::t_fc45ecc535ae81 66
+  s_55b60d7515c33d::t_a2b238bb4855a9 4-5,20,50-53,55,88
+  s_55b60d7515c33d::t_72868f26fe33f1 27-28
+  s_55b60d7515c33d::t_abbcf39c24f97f 35-36,60,77
+  s_55b60d7515c33d::t_106f17c24a09a5 1,6-19,56-59,61-65,67-76,78-87
+  s_e600f60aba0da0::t_1dd264966c088d 2-3,21-26,29-34,37-49,54,95-96
+  s_55b60d7515c33d::t_e1e39aa81fc0be 89-94
+src/components/pvp/PvpMatch.tsx
+  s_55b60d7515c33d::t_520c784cf3de82 1-605
+src/art3d/kit.tsx
+  s_e600f60aba0da0::t_16a5776fce649d 1,6-14,33-51,53-58,63,65-68,70-72,75-77,79-83,86,88-99,101-102,104-177,183,189-195,199-207,210-211,213-221,235-237,241-249
+  s_55b60d7515c33d::t_e185c28f9035fe 178-182,184-188,212
+  s_55b60d7515c33d::t_1738264ad04ab3 22,25,64,69,73,78,84-85,87,103
+  s_55b60d7515c33d::t_3d4048e7ef4a8f 3-4,28-32
+  s_55b60d7515c33d::t_a840178f2a6f9a 196,231
+  s_55b60d7515c33d::t_537655f6d74657 2,5,15-21,52,59-62,74,100,197-198,208-209,222-230,232-234,238-240
+  s_55b60d7515c33d::t_46ce0c1320fadd 23-24,26-27
+src/wordbound.css
+  s_55b60d7515c33d::t_280b661cb7313b 185-187,195-196
+  s_55b60d7515c33d::t_520c784cf3de82 1-184,188-194,197-810
+src/lib/config.ts
+  s_e600f60aba0da0::t_f3a2098f7bd5c9 1-15
+src/components/globe/GlobeScene.tsx
+  s_e600f60aba0da0::t_3dd54039bede19 1-245
+src/components/Account.tsx
+  s_e600f60aba0da0::t_5f36b38205d4c6 1-186
+src/art3d/TitleScene.tsx
+  s_e600f60aba0da0::t_e3a0ec1b9a49da 1,3-5,7-9,11-51,53,55,57-70,74-75,86,88-92,97-101,112-122,124-125,141-144
+  s_55b60d7515c33d::t_9ad80a5f6e883e 2,102-111,126-140
+  s_55b60d7515c33d::t_520c784cf3de82 6,10,52,54,56,71-73,76-85,87,93-96,123
+src/components/art/rendered.json
+  s_55b60d7515c33d::t_e185c28f9035fe 2-25,31-106,108-131,135-182,184-199,202-217,219-274,276-279,282-289,292-303,306-329,332-359
+  s_55b60d7515c33d::t_e1e39aa81fc0be 417-776
+  s_55b60d7515c33d::t_a25f2db440c2fa 1,26-30,107,132-134,183,200-201,218,275,280-281,290-291,304-305,330-331,360-416,777-778
+src/components/HowToPlay.tsx
+  s_e600f60aba0da0::t_505be94dca2578 1-150
+src/components/art/enemies-frost.tsx
+  s_e600f60aba0da0::t_c9c4d3b14c508c 1-180
+src/art3d/models/parts.tsx
+  s_55b60d7515c33d::t_a840178f2a6f9a 1-169
+src/art3d/models/greek.tsx
+  s_55b60d7515c33d::t_a840178f2a6f9a 1-186
+src/components/art/enemies-volcano.tsx
+  s_e600f60aba0da0::t_edad6b05827724 1-175
+tsconfig.node.json
+  s_e600f60aba0da0::t_e3b469f6722650 1-16
+src/components/art/bg-neon.tsx
+  s_e600f60aba0da0::t_5c23f0cf5eb3fb 1-82
+src/lib/i18n-id.ts
+  s_e600f60aba0da0::t_30b076bae40f52 1-1096
+src/art3d/models/candy.tsx
+  s_55b60d7515c33d::t_52de5db65b67a2 2-163
+  s_55b60d7515c33d::t_cac15b1acc2dea 1
+src/art3d/motion.ts
+  s_55b60d7515c33d::t_4e018ad3fbf6b6 107-108
+  s_55b60d7515c33d::t_106f17c24a09a5 2,11,20,23,112-114,131-133,173-174,178,212-216,218-225,246-252
+  s_55b60d7515c33d::t_537655f6d74657 1,3-10,12-19,21-22,24-106,109-111,115-130,134-172,175-177,179-211,217,226-245,253-275
+src/vite-env.d.ts
+  s_e600f60aba0da0::t_0286426141f9b4 1-4
+src/art3d/lands/jungle.tsx
+  s_e600f60aba0da0::t_6a42d06b7c2dba 57,61-64
+  s_e600f60aba0da0::t_427f19cf66f63a 1-56,58-60,65-83
+src/components/art/Pets.tsx
+  s_e600f60aba0da0::t_d06fc73e78fa9a 1-86
+src/components/art/enemies-bacteria.tsx
+  s_e600f60aba0da0::t_e391a4e005aeba 1-160
+README.md
+  s_55b60d7515c33d::t_e1accd9c81874e 7-8
+  s_55b60d7515c33d::t_159ddd3d9772c5 1-6,9-67
+src/lib/heroes.ts
+  s_e600f60aba0da0::t_c168e46759622a 1-157
+scripts/render-art.mjs
+  s_55b60d7515c33d::t_72868f26fe33f1 17-18,45-53
+  s_55b60d7515c33d::t_e185c28f9035fe 1-16,19-44,54-69
+src/components/art/EnemySvg.tsx
+  s_55b60d7515c33d::t_e185c28f9035fe 1-41
+src/art3d/studio.tsx
+  s_55b60d7515c33d::t_72868f26fe33f1 52
+  s_55b60d7515c33d::t_e185c28f9035fe 1-37,39-51,53-92,94-110
+  s_55b60d7515c33d::t_abbcf39c24f97f 38,93
+src/lib/stages.ts
+  h_691f31855c0833 1-322
+public/words-id.LICENSE.txt
+  s_e600f60aba0da0::t_4c810d1d1c5f68 1-47
+src/components/art/Sprite.tsx
+  s_e600f60aba0da0::t_194ff8572d8f23 1-35
+public/words.txt
+  s_e600f60aba0da0::t_3e6540bb10b841 1-170369
+src/art3d/models/heroes/pip.tsx
+  s_55b60d7515c33d::t_e21852c89a3694 14,25,39,44-46,50-52,57-58,67-69,73-74
+  s_55b60d7515c33d::t_17d8ea9cde5ea1 2-3
+  s_55b60d7515c33d::t_1738264ad04ab3 5,8,82-85,102,104-105,111,113,115-116,119,121-122,124,129,134,141,145,155-156,159
+  s_55b60d7515c33d::t_fb2e87ce5794b3 1,4,6-7,9-13,15-24,26-38,40-43,47-49,53-56,59-66,70-72,75-81,86-95,97-101,106-110,114,117-118,120,123,125-128,130-133,135-139,143-144,146-148,150-154,157-158,160-163
+  s_55b60d7515c33d::t_f37bf9bfaf0661 96,103,112,140,142,149
+src/art3d/models/pets/sparky.tsx
+  s_55b60d7515c33d::t_17d8ea9cde5ea1 1-2
+  s_55b60d7515c33d::t_9ad80a5f6e883e 96
+  s_55b60d7515c33d::t_3de10fa42e1614 3,5,9-11,13-29,31-51,54,59-62,64,66-68,70-84,86-94,97-103,105-108,112-114,116-118,122,124-126,128-130,135,137-140
+  s_55b60d7515c33d::t_fe7ee17aaf42db 131-134
+  s_55b60d7515c33d::t_e21852c89a3694 30,52-53,55-58,63,65,69
+  s_55b60d7515c33d::t_f37bf9bfaf0661 104,110-111,115,120-121,123
+  s_55b60d7515c33d::t_70e924894431d1 12
+  s_55b60d7515c33d::t_1738264ad04ab3 4,6-8,85,95,109,119,127,136
+src/lib/worldmap.ts
+  s_e600f60aba0da0::t_737c04da92b7cf 1-150
+src/lib/pvp/match.ts
+  s_e600f60aba0da0::t_a458368aec3449 1-70
+src/components/art/enemies-abyss.tsx
+  s_e600f60aba0da0::t_130eae23e7dd8e 1-188
+src/art3d/sculpt.tsx
+  s_55b60d7515c33d::t_fe7ee17aaf42db 231
+  s_55b60d7515c33d::t_e21852c89a3694 19,22,37,109,208-209,223,233,238-243,245-249,251-271,273-282,284,289-291
+  s_55b60d7515c33d::t_c7b96d1c7fd8ac 52-57,107,224-229,232,234-237,292,296,310,314
+  s_55b60d7515c33d::t_1738264ad04ab3 18,39-41,44,79,94,108,110,119,125,315
+  s_55b60d7515c33d::t_46ce0c1320fadd 2,4-17,20-21,23-36,38,42-43,45-51,58-78,80-93,95-103,106,113,115-118,120-124,126-133,155-161,164-182,184-207,210-212,222,250,283,285-288,293-295,297-304,312,316-318
+  s_55b60d7515c33d::t_f37bf9bfaf0661 1,3,104-105,111-112,114,134-154,162-163,183,213-221,230,244,272,305-309,311,313
+src/components/art/enemies-desert.tsx
+  s_e600f60aba0da0::t_457d6e8a86be5f 1-129
+src/lib/dictionary.ts
+  s_e600f60aba0da0::t_33c753f376bf25 1-30
+src/lib/i18n.ts
+  s_e600f60aba0da0::t_a99461812ac677 1-42
+art.html
+  s_e600f60aba0da0::t_d7f915ca9519d2 1-12
+src/components/art/bg-candy.tsx
+  s_e600f60aba0da0::t_1610110448c7f1 1-83
+src/components/pvp/useRoom.ts
+  s_e600f60aba0da0::t_9f8bbf477664b4 1-175
+src/components/LevelUp.tsx
+  s_e600f60aba0da0::t_0756bdbcf7688a 1-156
+src/art3d/models/heroes/luma.tsx
+  s_55b60d7515c33d::t_3de10fa42e1614 27,77,100-101
+  s_55b60d7515c33d::t_1738264ad04ab3 4,7-8,122,124-127,129-131,134,138,141,148,153,164,169,171
+  s_55b60d7515c33d::t_e21852c89a3694 15,20,22-23,28,38,51,53-54,56,58-59,64-65,72-73,84
+  s_55b60d7515c33d::t_fb2e87ce5794b3 3,5-6,9-14,16-19,21,24-26,29-37,39-50,52,55,57,60-63,66-71,74-76,78-83,85-99,102-116,118-121,123,128,132-133,135-137,139-140,142-147,150-152,154-155,157-158,160-162,165-168,170,172-175
+  s_55b60d7515c33d::t_f37bf9bfaf0661 117,149,156,159,163
+  s_55b60d7515c33d::t_17d8ea9cde5ea1 1-2
+render.yaml
+  s_e600f60aba0da0::t_69802060099872 1-21
+src/art3d/models/bacteria.tsx
+  s_55b60d7515c33d::t_4856796db62d0d 62
+  s_55b60d7515c33d::t_e185c28f9035fe 38
+  s_55b60d7515c33d::t_a840178f2a6f9a 1-37,39-61,63-129
+public/words-id.txt
+  s_e600f60aba0da0::t_03ce5b7c9a8a71 1-65339
+src/components/Screens.tsx
+  s_55b60d7515c33d::t_72868f26fe33f1 1-540
+eslint.config.js
+  s_e600f60aba0da0::t_81c5bc23c1deb0 1-21
+vite.config.ts
+  s_e600f60aba0da0::t_a99e558dda7756 1-21
+src/art3d/attacks.ts
+  s_55b60d7515c33d::t_106f17c24a09a5 1-189,191-207,213-214,217-220,233-236,244-250,252-437,439-454,457-513,515-540,542-574,576,578-589,591-633,635,637-645,649-684,686-714,716-723,727-757,759-810
+  s_55b60d7515c33d::t_e185c28f9035fe 726
+  s_55b60d7515c33d::t_fe7ee17aaf42db 208-212,215-216
+  s_55b60d7515c33d::t_4e018ad3fbf6b6 221-232,237-243
+  s_55b60d7515c33d::t_4856796db62d0d 438,541,577,590,636,648,715,758
+  s_55b60d7515c33d::t_0c2ebbb4d89b76 190,251,455-456,514,575,634,646-647,685,724-725
+src/art3d/Detailed.tsx
+  s_55b60d7515c33d::t_f1e0f77b93ca76 1-29
+src/components/art/Enemy.tsx
+  s_55b60d7515c33d::t_72868f26fe33f1 9-14
+  s_55b60d7515c33d::t_e185c28f9035fe 1-8,15-18
+.gitignore
+  h_691f31855c0833 1-8
+src/lib/pets.ts
+  h_691f31855c0833 1-67
+src/art3d/models/frost.tsx
+  s_55b60d7515c33d::t_e185c28f9035fe 92
+  s_55b60d7515c33d::t_52de5db65b67a2 1-91,93-164
+src/lib/pvp/storage.ts
+  s_e600f60aba0da0::t_e9f70744c951ce 1-70
+src/components/battle/letters.tsx
+  s_e600f60aba0da0::t_0dda4527e4374f 1-159
+src/art3d/models/pirates.tsx
+  s_55b60d7515c33d::t_a840178f2a6f9a 1-195
+src/art3d/models/pets/bloom.tsx
+  s_55b60d7515c33d::t_f37bf9bfaf0661 91,94,100-101,117
+  s_55b60d7515c33d::t_1738264ad04ab3 3-4,6-7,9-10,35,70,78,99,102,112,116,120
+  s_55b60d7515c33d::t_3de10fa42e1614 5,8,11-13,15,17-28,31-34,36-49,51,57,60-69,71-77,79-90,92-93,95-98,103-111,113-115,118,121-123
+  s_55b60d7515c33d::t_17d8ea9cde5ea1 1-2
+  s_55b60d7515c33d::t_e21852c89a3694 14,16,29-30,50,52-56,58-59,119
+src/components/art/Hero.tsx
+  s_e600f60aba0da0::t_24c86da2933a61 1-51
+src/art3d/puppets.tsx
+  s_55b60d7515c33d::t_a25f2db440c2fa 46-47,145,263,267-269,277-280
+  s_55b60d7515c33d::t_106f17c24a09a5 5,194
+  s_55b60d7515c33d::t_252cce27fb5f90 110-112,199,270-276
+  s_55b60d7515c33d::t_520c784cf3de82 1-4,6-45,48-109,113-144,146-193,195-198,200-262,264-266,281-303
+src/components/art/enemies-jungle.tsx
+  s_e600f60aba0da0::t_4801d605a0e77e 1-150
+src/components/art/bg-clockwork.tsx
+  s_e600f60aba0da0::t_1a8860a6f16ddc 1-87
+src/lib/progression.ts
+  h_691f31855c0833 1-127
+src/components/art/enemies-clockwork.tsx
+  s_e600f60aba0da0::t_54e392b1e0f01c 1-208
+src/art3d/lands/parts.tsx
+  s_e600f60aba0da0::t_c5c748a179193e 1-37
+src/components/pvp/PvpScreen.tsx
+  s_e600f60aba0da0::t_087e3b4f084220 1-120
+src/art3d/models/graveyard.tsx
+  s_55b60d7515c33d::t_a840178f2a6f9a 2-9,11-57,59-147
+  s_55b60d7515c33d::t_e185c28f9035fe 10,58
+  s_55b60d7515c33d::t_52de5db65b67a2 1
+src/lib/pvp/protocol.ts
+  s_e600f60aba0da0::t_fa7affbec8191b 1-151
+src/lib/pvp/server.ts
+  s_e600f60aba0da0::t_1c1d71ab761bd4 1-7
+src/lib/abilities.ts
+  s_e600f60aba0da0::t_ee06a0a4233014 1-46
+src/components/Game.tsx
+  s_e600f60aba0da0::t_00f3345ba9b31f 1-377
+src/lib/letters.ts
+  s_e600f60aba0da0::t_4a3721f491d404 1-151
+src/art3d/models/flesh.tsx
+  s_55b60d7515c33d::t_e21852c89a3694 44
+  s_55b60d7515c33d::t_f37bf9bfaf0661 35
+  s_55b60d7515c33d::t_57659798ab64e6 2-4,6,12,15,17-18,21-24,36-43,45-55,57-60
+  s_55b60d7515c33d::t_1b7224661b07e2 19,56
+  s_55b60d7515c33d::t_1738264ad04ab3 1,5,7-11,13-14,16,20,25-34
+src/components/WorldMap.tsx
+  s_55b60d7515c33d::t_72868f26fe33f1 1-188
+src/art3d/models/desert.tsx
+  s_55b60d7515c33d::t_a840178f2a6f9a 1-174
+src/art3d/models/pets/pocket.tsx
+  s_55b60d7515c33d::t_17d8ea9cde5ea1 1-2
+  s_55b60d7515c33d::t_e21852c89a3694 24,26,33,40,42-43,48,52-54,56-57,59-60,65-66
+  s_55b60d7515c33d::t_3de10fa42e1614 3,5,8-23,25,27-32,34-39,41,44-47,49-51,55,58,61-64,67-81,83-86,88-93,95,97,102-103,105-108,110,112,116-117,119-121,123-125,127-130
+  s_55b60d7515c33d::t_f37bf9bfaf0661 82,87,104,109,113,115,122
+  s_55b60d7515c33d::t_1738264ad04ab3 4,6-7,94,96,98-101,111,114,118,126
+src/main.tsx
+  s_e600f60aba0da0::t_b1d2daecf1f1e7 1-10
+src/components/HeroPicker.tsx
+  s_e600f60aba0da0::t_48eb263febb243 1-47
+src/art3d/models/sky.tsx
+  s_55b60d7515c33d::t_cac15b1acc2dea 1-148
+src/components/art/enemies-sky.tsx
+  s_e600f60aba0da0::t_8903d563dd2da2 1-225
+src/components/art/Icons.tsx
+  s_e600f60aba0da0::t_3e1b2b15b95d5e 1-167
+src/art3d/models/heroes.tsx
+  s_55b60d7515c33d::t_fb2e87ce5794b3 1-5,8-9
+  s_e600f60aba0da0::t_719c8478906486 6-7,10-15
+src/art3d/models/neon.tsx
+  s_55b60d7515c33d::t_e185c28f9035fe 108-110
+  s_55b60d7515c33d::t_cac15b1acc2dea 1-107,111-166
+src/lib/account.ts
+  s_e600f60aba0da0::t_55dd44023726ed 1-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "a4e77c861a44e30e3a884f691a127fff19ac12c3",
+  "prompts": {},
+  "humans": {
+    "h_691f31855c0833": {
+      "author": "rizqitiket <rizqi.pangestu@tiket.com>"
+    }
+  },
+  "sessions": {
+    "s_55b60d7515c33d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dc42cc71-085f-4d13-85d0-ca0c9dda7848",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "rizqitiket <rizqi.pangestu@tiket.com>"
+    },
+    "s_e600f60aba0da0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e81d40fd-545a-4422-ba85-7e715e6e4a19",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "rizqitiket <rizqi.pangestu@tiket.com>"
+    }
+  }
+}
