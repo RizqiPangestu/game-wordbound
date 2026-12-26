@@ -1,0 +1,810 @@
+.wb-root {
+  --wb-ink: #2b1d14;
+  --wb-paper: #f7ebcf;
+  --wb-paper-dark: #d9c294;
+  color-scheme: dark;
+  min-height: 100dvh;
+  background: radial-gradient(circle at 50% 0%, var(--wb-stage-bg, #2a2232) 0%, #120e16 75%);
+  color: #fdf6e3;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.wb-display {
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-shadow: 0 2px 0 var(--wb-ink), 0 0 12px rgb(0 0 0 / 0.35);
+}
+
+/* ---------- buttons ---------- */
+.wb-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-radius: 0.9rem;
+  border: 3px solid var(--wb-ink);
+  padding: 0.55rem 1rem;
+  font-weight: 800;
+  color: var(--wb-ink);
+  background: var(--wb-paper);
+  box-shadow: 0 4px 0 var(--wb-ink);
+  transition: transform 80ms ease, box-shadow 80ms ease, filter 120ms ease;
+}
+.wb-btn:hover:not(:disabled) { filter: brightness(1.06); }
+.wb-btn:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 var(--wb-ink); }
+.wb-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.wb-btn:focus-visible { outline: 3px solid #ffd84a; outline-offset: 2px; }
+.wb-btn-primary { background: #ffb02e; }
+.wb-btn-danger { background: #f26b5b; }
+.wb-btn-green { background: #7bd65c; }
+.wb-btn-ghost { background: rgb(255 255 255 / 0.12); color: #fdf6e3; border-color: rgb(0 0 0 / 0.6); }
+
+.wb-panel {
+  border: 3px solid var(--wb-ink);
+  border-radius: 1.1rem;
+  background: var(--wb-paper);
+  color: var(--wb-ink);
+  box-shadow: 0 6px 0 var(--wb-ink);
+}
+
+/* ---------- tiles ---------- */
+.wb-tile {
+  position: relative;
+  aspect-ratio: 1;
+  max-height: min(5.2rem, 9.5dvh);
+  width: 100%;
+  border-radius: 0.8rem;
+  border: 3px solid var(--wb-ink);
+  background: linear-gradient(180deg, #fff6dc 0%, #f1dca8 100%);
+  box-shadow: 0 4px 0 var(--wb-ink);
+  color: var(--wb-ink);
+  font-weight: 900;
+  font-size: clamp(1.3rem, min(6.5vw, 4dvh), 2.1rem);
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 90ms ease, box-shadow 90ms ease, opacity 120ms ease;
+  animation: wb-tile-in 260ms cubic-bezier(.2,1.4,.5,1) backwards;
+}
+.wb-tile:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 var(--wb-ink); }
+.wb-tile[data-selected="true"] { opacity: 0.28; transform: scale(0.92); }
+.wb-tile[data-attr] {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--wb-attr) 35%, #fff6dc) 0%, color-mix(in srgb, var(--wb-attr) 65%, #f1dca8) 100%);
+  box-shadow: 0 4px 0 var(--wb-ink), 0 0 14px color-mix(in srgb, var(--wb-attr) 70%, transparent);
+}
+.wb-tile[data-frozen="true"] {
+  background: linear-gradient(180deg, #e0f4ff 0%, #9fd3f2 100%);
+  color: #5a7d95;
+  cursor: not-allowed;
+}
+/* letter value coin: bronze / silver / gold */
+.wb-coin {
+  position: absolute;
+  right: 0.3rem;
+  bottom: 0.3rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--wb-ink);
+  box-shadow: inset 0 -2px 0 rgb(0 0 0 / 0.2), inset 0 2px 0 rgb(255 255 255 / 0.55);
+}
+.wb-coin[data-tier="1"] { background: linear-gradient(135deg, #e7a46b, #a8622c); }
+.wb-coin[data-tier="2"] { background: linear-gradient(135deg, #f4f6f8, #9aa4b1); }
+.wb-coin[data-tier="3"] { background: linear-gradient(135deg, #fff1a8, #e0a915); box-shadow: 0 0 6px #ffd84a, inset 0 -2px 0 rgb(0 0 0 / 0.2); }
+
+.wb-tile[data-stone="true"] {
+  background:
+    radial-gradient(circle at 30% 25%, rgb(255 255 255 / 0.25) 0 8%, transparent 9%),
+    radial-gradient(circle at 70% 70%, rgb(0 0 0 / 0.18) 0 10%, transparent 11%),
+    linear-gradient(160deg, #a8a29e 0%, #6b6460 100%);
+  color: rgb(43 29 20 / 0.35);
+  cursor: not-allowed;
+  animation: wb-petrify 520ms ease-out;
+}
+.wb-tile-crack {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+@keyframes wb-petrify {
+  0% { transform: scale(1); filter: brightness(1.8); }
+  30% { transform: scale(1.12) rotate(-3deg); }
+  60% { transform: scale(0.94) rotate(2deg); }
+  100% { transform: none; filter: none; }
+}
+.wb-tile-badge {
+  position: absolute;
+  left: -0.35rem;
+  top: -0.35rem;
+  display: grid;
+  place-items: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 999px;
+  border: 2px solid var(--wb-ink);
+  background: var(--wb-attr);
+  color: #fff;
+}
+.wb-tile-ice {
+  position: absolute;
+  inset: 0;
+  border-radius: 0.55rem;
+  background: repeating-linear-gradient(135deg, rgb(255 255 255 / 0.5) 0 6px, transparent 6px 14px);
+  display: grid;
+  place-items: center;
+}
+
+@keyframes wb-tile-in {
+  from { transform: scale(0.2) translateY(-20px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+.wb-word-invalid { animation: wb-wobble 320ms ease; }
+@keyframes wb-wobble {
+  0%, 100% { transform: none; }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(7px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(3px); }
+}
+
+/* ---------- characters ---------- */
+.wb-actor svg { overflow: visible; }
+.wb-body { transform-box: fill-box; transform-origin: 50% 100%; animation: wb-bob 2.2s ease-in-out infinite; }
+.wb-actor-enemy .wb-body { animation-duration: 1.8s; }
+.wb-floating .wb-body { animation: wb-hover 2.4s ease-in-out infinite; }
+@keyframes wb-bob {
+  0%, 100% { transform: scale(1, 1); }
+  50% { transform: scale(1.03, 0.97); }
+}
+@keyframes wb-hover {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* live 3D in a fight (LiveActor.tsx): drawn 35% bigger than the picture on every side (MARGIN in puppets.tsx) */
+.wb-live-canvas { position: absolute; left: -35%; top: -35%; width: 170%; height: 170%; max-width: none; pointer-events: none; visibility: hidden; }
+.wb-live > .wb-live-canvas { visibility: visible; }
+.wb-live .wb-body { visibility: hidden; }
+
+/*
+ * attack: crouch and lean back, dash forward, hold for the hit, return. The hit lands at 46% (LUNGE_MS in fx.tsx).
+ * Pictures and drawings can't bend, so they stretch and tip instead; live 3D characters do that themselves.
+ */
+.wb-anim-attack { animation: wb-lunge 860ms both; transform-origin: 50% 95%; }
+.wb-actor-enemy .wb-anim-attack { --wb-dir: -1; }
+@keyframes wb-lunge {
+  0% { transform: none; animation-timing-function: ease-out; }
+  28% { transform: translateX(calc(var(--wb-dir, 1) * -12%)) rotate(calc(var(--wb-dir, 1) * -11deg)) scale(1.07, 0.9); animation-timing-function: cubic-bezier(.6,0,.9,.6); }
+  46% { transform: translateX(calc(var(--wb-dir, 1) * 74%)) rotate(calc(var(--wb-dir, 1) * 17deg)) scale(1.08, 0.97); animation-timing-function: ease-out; }
+  54% { transform: translateX(calc(var(--wb-dir, 1) * 70%)) rotate(calc(var(--wb-dir, 1) * 9deg)) scale(0.96, 1.05); }
+  66% { transform: translateX(calc(var(--wb-dir, 1) * 70%)) rotate(calc(var(--wb-dir, 1) * 6deg)); animation-timing-function: ease-in-out; }
+  90% { transform: translateX(calc(var(--wb-dir, 1) * -2%)) rotate(calc(var(--wb-dir, 1) * -2deg)) scale(1.02, 0.98); }
+  100% { transform: none; }
+}
+.wb-anim-attack:has(.wb-live) { animation-name: wb-dash; }
+@keyframes wb-dash {
+  0% { transform: none; animation-timing-function: ease-out; }
+  28% { transform: translateX(calc(var(--wb-dir, 1) * -9%)); animation-timing-function: cubic-bezier(.6,0,.9,.6); }
+  46% { transform: translateX(calc(var(--wb-dir, 1) * 76%)); }
+  68% { transform: translateX(calc(var(--wb-dir, 1) * 80%)); animation-timing-function: ease-in-out; }
+  100% { transform: none; }
+}
+
+/* sword slash drawn over the target */
+.wb-slash {
+  position: absolute;
+  inset: -6%;
+  pointer-events: none;
+  z-index: 5;
+  filter: drop-shadow(0 0 6px #fff7c2) drop-shadow(0 0 12px #ffd84a);
+  animation: wb-slash 420ms ease-out forwards;
+}
+.wb-slash[data-flip="true"] { transform: scaleX(-1); }
+@keyframes wb-slash {
+  0% { opacity: 0; clip-path: inset(0 100% 0 0); }
+  15% { opacity: 1; }
+  55% { opacity: 1; clip-path: inset(0 0 0 0); }
+  100% { opacity: 0; clip-path: inset(0 0 0 0); }
+}
+
+/* critical: a red slash over a red burst */
+.wb-slash[data-crit="true"] {
+  inset: -14%;
+  filter: drop-shadow(0 0 6px #ff9a9a) drop-shadow(0 0 16px #ef4444) drop-shadow(0 0 2px #7f1d1d);
+}
+.wb-crit-burst {
+  position: absolute;
+  inset: 4%;
+  z-index: 4;
+  pointer-events: none;
+  border-radius: 50%;
+  background:
+    repeating-conic-gradient(from 8deg, rgb(255 255 255 / 0.9) 0 4deg, transparent 4deg 22deg),
+    radial-gradient(circle, rgb(255 240 240 / 0.95) 0 14%, rgb(239 68 68 / 0.85) 30%, rgb(153 27 27 / 0.45) 52%, transparent 70%);
+  mask: radial-gradient(circle, #000 0 55%, transparent 72%);
+  animation: wb-crit-burst 520ms ease-out forwards;
+}
+@keyframes wb-crit-burst {
+  0% { opacity: 0; transform: scale(0.2) rotate(0deg); }
+  25% { opacity: 1; transform: scale(1) rotate(12deg); }
+  100% { opacity: 0; transform: scale(1.45) rotate(24deg); }
+}
+
+/* double damage: the return cut crosses the first one */
+.wb-slash[data-second="true"] { transform: scaleY(-1); animation-delay: 150ms; opacity: 0; }
+.wb-slash[data-second="true"][data-flip="true"] { transform: scale(-1, -1); }
+
+/* shattered target: a thrust that goes straight through, throwing shards out of the back */
+.wb-pierce {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+}
+.wb-pierce[data-flip="true"] { transform: scaleX(-1); }
+.wb-pierce-beam {
+  position: absolute;
+  left: -30%;
+  right: -30%;
+  top: 44%;
+  height: 0.95rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, #5eead4 15%, #fff 72%, #ccfbf1 88%, transparent);
+  box-shadow: 0 0 12px #2dd4bf, 0 0 26px #14b8a6;
+  filter: drop-shadow(0 0 2px #134e4a);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  animation: wb-pierce 380ms cubic-bezier(.2,.9,.3,1) forwards;
+}
+@keyframes wb-pierce {
+  0% { opacity: 0; transform: translateX(-60%) scaleY(0.5); }
+  30% { opacity: 1; transform: translateX(0) scaleY(1.3); }
+  100% { opacity: 0; transform: translateX(25%) scaleY(0.4); }
+}
+.wb-pierce i {
+  position: absolute;
+  top: 46%;
+  right: 8%;
+  width: 0.95rem;
+  height: 0.95rem;
+  background: #ccfbf1;
+  border: 2px solid #0f766e;
+  clip-path: polygon(50% 0, 100% 60%, 30% 100%, 0 40%);
+  opacity: 0;
+  animation: wb-pierce-shard 520ms ease-out 140ms forwards;
+}
+.wb-pierce i:nth-child(2) { --dx: 2.6rem; --dy: -2rem; }
+.wb-pierce i:nth-child(3) { --dx: 3.2rem; --dy: 0.4rem; }
+.wb-pierce i:nth-child(4) { --dx: 2.2rem; --dy: 2rem; }
+.wb-pierce i:nth-child(5) { --dx: 1.6rem; --dy: -3rem; }
+@keyframes wb-pierce-shard {
+  0% { opacity: 1; transform: translate(0, 0) rotate(0deg); }
+  100% { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(220deg); }
+}
+
+/* poison: a widening cone of green, bubbling venom breath (the same motion as the frost breath) */
+.wb-venom-puff {
+  position: absolute;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin: -0.7rem 0 0 -0.7rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(236 252 203 / 0.95), rgb(163 230 53 / 0.75) 45%, rgb(77 124 15 / 0) 72%);
+  filter: blur(1px);
+  pointer-events: none;
+  z-index: 15;
+  opacity: 0;
+  animation: wb-breath 620ms ease-out forwards;
+}
+.wb-venom-drop {
+  position: absolute;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin: -0.35rem 0 0 -0.35rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ecfccb, #a3e635 40%, #4d7c0f 85%);
+  border: 1.5px solid #365314;
+  box-shadow: 0 0 6px #84cc16;
+  pointer-events: none;
+  z-index: 16;
+  opacity: 0;
+  animation: wb-breath-flake 640ms ease-out forwards;
+}
+
+/* freeze: a widening cone of icy mist with snowflakes in it */
+.wb-frost-puff {
+  position: absolute;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin: -0.7rem 0 0 -0.7rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(255 255 255 / 0.95), rgb(186 230 253 / 0.7) 45%, rgb(56 189 248 / 0) 72%);
+  filter: blur(1px);
+  pointer-events: none;
+  z-index: 15;
+  opacity: 0;
+  animation: wb-breath 620ms ease-out forwards;
+}
+.wb-frost-flake {
+  position: absolute;
+  margin: -0.6rem 0 0 -0.5rem;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: #f0f9ff;
+  text-shadow: 0 0 6px #38bdf8, 0 0 2px #0c4a6e;
+  pointer-events: none;
+  z-index: 16;
+  opacity: 0;
+  animation: wb-breath-flake 640ms ease-out forwards;
+}
+@keyframes wb-breath {
+  0% { left: var(--x0); top: var(--y0); opacity: 0; transform: scale(0.3); }
+  15% { opacity: 0.95; }
+  55% { top: calc((var(--y0) + var(--y1)) / 2 - var(--arc)); }
+  85% { opacity: 0.85; }
+  100% { left: var(--x1); top: var(--y1); opacity: 0; transform: scale(2.8); }
+}
+@keyframes wb-breath-flake {
+  0% { left: var(--x0); top: var(--y0); opacity: 0; transform: rotate(0deg) scale(0.5); }
+  20% { opacity: 1; }
+  100% { left: var(--x1); top: var(--y1); opacity: 0; transform: rotate(240deg) scale(1.2); }
+}
+
+/* poisoned: pulsing green tint */
+.wb-poisoned { animation: wb-poisoned 1.6s ease-in-out infinite; }
+@keyframes wb-poisoned {
+  0%, 100% { filter: none; }
+  50% { filter: sepia(0.8) saturate(4) hue-rotate(45deg) brightness(1.05) drop-shadow(0 0 8px #84cc16); }
+}
+
+/* armor broken: blood drops falling from the body */
+.wb-bleed { position: absolute; inset: 0; pointer-events: none; z-index: 4; }
+.wb-bleed span {
+  position: absolute;
+  top: 36%;
+  width: 0.95rem;
+  height: 0.95rem;
+  background: radial-gradient(circle at 35% 35%, #f87171 0 18%, #dc2626 45%, #991b1b 100%);
+  border: 2px solid #5f1010;
+  border-radius: 0 50% 50% 50%;
+  opacity: 0;
+  animation: wb-drip 1.9s ease-in infinite;
+}
+.wb-bleed span:nth-child(1) { left: 34%; }
+.wb-bleed span:nth-child(2) { left: 56%; top: 30%; animation-delay: 0.5s; width: 1.15rem; height: 1.15rem; }
+.wb-bleed span:nth-child(3) { left: 45%; top: 50%; animation-delay: 1s; }
+.wb-bleed span:nth-child(4) { left: 64%; top: 46%; animation-delay: 1.4s; width: 0.75rem; height: 0.75rem; }
+.wb-bleed span:nth-child(5) { left: 28%; top: 54%; animation-delay: 0.8s; width: 0.8rem; height: 0.8rem; }
+@keyframes wb-drip {
+  0% { opacity: 0; transform: translateY(0) rotate(45deg) scale(0.3); }
+  15% { opacity: 1; transform: translateY(0) rotate(45deg) scale(1); }
+  70% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(220%) rotate(45deg) scale(0.85); }
+}
+
+/* heal: glowing ring on the ground, light rising up the body */
+.wb-heal-fx { position: absolute; inset: 0; pointer-events: none; z-index: 5; }
+.wb-heal-fx .wb-heal-ring {
+  position: absolute;
+  left: 15%;
+  right: 15%;
+  bottom: 0;
+  height: 16%;
+  border-radius: 50%;
+  border: 3px solid #b9ffcb;
+  background: radial-gradient(ellipse, rgb(134 255 170 / 0.7), rgb(134 255 170 / 0) 70%);
+  box-shadow: 0 0 16px #6dff98;
+  animation: wb-heal-ring 1s ease-out forwards;
+}
+.wb-heal-fx .wb-heal-beam {
+  position: absolute;
+  left: 25%;
+  right: 25%;
+  bottom: 6%;
+  height: 80%;
+  border-radius: 40% 40% 10% 10%;
+  background: linear-gradient(to top, rgb(167 255 190 / 0.75), rgb(255 255 255 / 0));
+  transform-origin: bottom;
+  animation: wb-heal-beam 1s ease-out forwards;
+}
+.wb-heal-fx i {
+  position: absolute;
+  bottom: 12%;
+  font-style: normal;
+  font-weight: 900;
+  font-size: 1.1rem;
+  color: #eaffef;
+  text-shadow: 0 0 6px #3ddc6f;
+  animation: wb-heal-plus 1s ease-out forwards;
+}
+.wb-heal-fx i:nth-of-type(1) { left: 30%; }
+.wb-heal-fx i:nth-of-type(2) { left: 50%; animation-delay: 0.15s; }
+.wb-heal-fx i:nth-of-type(3) { left: 66%; animation-delay: 0.3s; }
+@keyframes wb-heal-ring {
+  0% { transform: scale(0.3); opacity: 0; }
+  25% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.15); opacity: 0; }
+}
+@keyframes wb-heal-beam {
+  0% { transform: scaleY(0); opacity: 0; }
+  35% { transform: scaleY(1); opacity: 1; }
+  100% { transform: scaleY(1); opacity: 0; }
+}
+@keyframes wb-heal-plus {
+  0% { transform: translateY(0) scale(0.5); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: translateY(-420%) scale(1.1); opacity: 0; }
+}
+
+/* lifesteal: bright orbs flowing from the victim to the drainer */
+.wb-drain-orb {
+  position: absolute;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin: -0.4rem 0 0 -0.4rem;
+  border-radius: 999px;
+  background: radial-gradient(circle at 35% 35%, #fff, #ff7ab8 45%, #c0267a 100%);
+  box-shadow: 0 0 10px #ff5fae, 0 0 18px #ff9fd0;
+  pointer-events: none;
+  z-index: 15;
+  opacity: 0;
+  animation: wb-drain 760ms cubic-bezier(.5,0,.5,1) forwards;
+}
+@keyframes wb-drain {
+  0% { left: var(--x0); top: var(--y0); opacity: 0; transform: scale(0.4); }
+  15% { opacity: 1; transform: scale(1); }
+  50% { left: calc((var(--x0) + var(--x1)) / 2); top: calc(var(--y0) - var(--arc)); }
+  90% { opacity: 1; }
+  100% { left: var(--x1); top: var(--y1); opacity: 0; transform: scale(0.6); }
+}
+
+/* guard: translucent shield sphere */
+.wb-shield {
+  position: absolute;
+  inset: 2% 0 -4% 0;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 4;
+  border: 2px solid rgb(186 230 253 / 0.9);
+  background: radial-gradient(circle at 35% 28%, rgb(255 255 255 / 0.55) 0 8%, rgb(125 211 252 / 0.22) 30%, rgb(56 189 248 / 0.12) 65%, rgb(56 189 248 / 0.3) 100%);
+  box-shadow: 0 0 18px rgb(125 211 252 / 0.75), inset 0 0 22px rgb(125 211 252 / 0.55);
+  animation: wb-shield-in 420ms cubic-bezier(.2,1.4,.5,1), wb-shield-pulse 2.2s ease-in-out 420ms infinite;
+}
+/* Bloom's Petal Shield on the hero */
+.wb-shield[data-kind="petal"] {
+  border-color: rgb(251 207 232 / 0.95);
+  background: radial-gradient(circle at 35% 28%, rgb(255 255 255 / 0.55) 0 8%, rgb(249 168 212 / 0.25) 30%, rgb(134 239 172 / 0.14) 65%, rgb(244 114 182 / 0.32) 100%);
+  box-shadow: 0 0 18px rgb(244 114 182 / 0.7), inset 0 0 22px rgb(134 239 172 / 0.5);
+}
+@keyframes wb-shield-in {
+  from { transform: scale(0.3); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes wb-shield-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.03); opacity: 1; }
+}
+
+/* frozen enemy: an ice block closes around it */
+.wb-ice {
+  position: absolute;
+  inset: 4% 2% -2% 2%;
+  pointer-events: none;
+  z-index: 4;
+  animation: wb-ice-in 380ms cubic-bezier(.2,1.3,.5,1);
+}
+.wb-ice svg { width: 100%; height: 100%; overflow: visible; }
+.wb-ice .wb-ice-shine { animation: wb-ice-shine 2.4s ease-in-out infinite; }
+@keyframes wb-ice-in {
+  0% { transform: scale(1.25); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes wb-ice-shine {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 0.9; }
+}
+
+/* pause: the whole battle dims */
+.wb-paused-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgb(5 3 10 / 0.78);
+  backdrop-filter: blur(3px) grayscale(0.5);
+  animation: wb-fade-in 200ms ease-out;
+}
+@keyframes wb-fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* world map */
+.wb-globe {
+  position: relative;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.wb-globe:active { cursor: grabbing; }
+/* the glow of the atmosphere around the 3D planet */
+.wb-globe::before {
+  content: "";
+  position: absolute;
+  inset: 1%;
+  border-radius: 999px;
+  background: radial-gradient(circle, transparent 84%, rgb(143 216 255 / 0.45) 88%, transparent 100%);
+  pointer-events: none;
+}
+/* sunlight from the top left and a darker rim, over the planet but under the markers */
+.wb-globe-shade {
+  inset: 6%;
+  background:
+    radial-gradient(circle at 32% 26%, rgb(255 255 255 / 0.28), transparent 45%),
+    radial-gradient(circle, transparent 70%, rgb(10 20 64 / 0.45) 100%);
+}
+/* shown until the 3D planet has loaded: the globe is 88% of the box wide */
+.wb-globe-sea {
+  inset: 6%;
+  background: radial-gradient(circle at 40% 35%, #7fd3f7, #3a8fd0 55%, #174f92);
+  border: 2px solid var(--wb-ink);
+}
+.wb-globe-marker {
+  position: absolute;
+  transform: translate(-50%, -50%) scale(var(--s, 1));
+  display: grid;
+  place-items: center;
+  width: 3.2rem;
+  height: 3.2rem;
+  border-radius: 999px;
+  border: 3px solid var(--wb-ink);
+  background: #fff6dc;
+  box-shadow: 0 3px 0 var(--wb-ink);
+  transition: opacity 150ms;
+}
+.wb-globe-marker[data-state="locked"] { background: #6b6478; }
+.wb-globe-marker[data-state="locked"] > .wb-globe-art { filter: grayscale(1) brightness(0.55); }
+.wb-globe-marker[data-state="cleared"] { background: #bbf7d0; }
+.wb-globe-marker[data-selected="true"] { outline: 3px solid #fde047; outline-offset: 2px; }
+.wb-globe-marker[data-state="current"]::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 999px;
+  border: 3px solid #fde047;
+  animation: wb-ring 1.6s ease-out infinite;
+}
+@keyframes wb-ring {
+  from { transform: scale(0.8); opacity: 1; }
+  to { transform: scale(1.35); opacity: 0; }
+}
+.wb-globe-art { width: 82%; height: 82%; }
+.wb-globe-flag {
+  position: absolute;
+  top: -0.55rem;
+  right: -0.55rem;
+  display: grid;
+  place-items: center;
+  min-width: 1.35rem;
+  height: 1.35rem;
+  padding: 0 0.2rem;
+  border-radius: 999px;
+  border: 2px solid var(--wb-ink);
+  background: #fde047;
+  color: var(--wb-ink);
+  font-size: 0.7rem;
+  font-weight: 900;
+}
+
+/* countdown for timed enemies */
+.wb-timer {
+  position: relative;
+  height: 0.5rem;
+  border-radius: 999px;
+  border: 2px solid var(--wb-ink);
+  background: #2b1d14;
+  overflow: hidden;
+}
+.wb-timer > span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: linear-gradient(90deg, #ffd84a, #ffb02e);
+  transition: width 100ms linear;
+}
+.wb-timer[data-danger="true"] > span { background: #ef4444; animation: wb-blink 0.5s steps(2) infinite; }
+@keyframes wb-blink { 50% { opacity: 0.45; } }
+
+.wb-anim-cast { animation: wb-cast 600ms ease-out; }
+@keyframes wb-cast {
+  0% { transform: none; filter: none; }
+  40% { transform: scale(1.12) translateY(-6%); filter: drop-shadow(0 0 14px #c084fc) brightness(1.2); }
+  100% { transform: none; filter: none; }
+}
+
+/* knocked away from the attacker, with a red flash */
+.wb-anim-hurt { animation: wb-hurt 520ms ease-out; transform-origin: 50% 95%; }
+.wb-actor-enemy .wb-anim-hurt { --wb-dir: -1; }
+@keyframes wb-hurt {
+  0% { transform: none; filter: none; }
+  16% { transform: translateX(calc(var(--wb-dir, 1) * -11%)) rotate(calc(var(--wb-dir, 1) * -9deg)) scale(0.95, 1.03); filter: brightness(1.8) sepia(1) saturate(6) hue-rotate(-40deg); }
+  40% { transform: translateX(calc(var(--wb-dir, 1) * -8%)) rotate(calc(var(--wb-dir, 1) * -4deg)) scale(1.05, 0.95); filter: brightness(1.3) sepia(0.6) saturate(4) hue-rotate(-40deg); }
+  70% { transform: translateX(calc(var(--wb-dir, 1) * 2%)) rotate(calc(var(--wb-dir, 1) * 2deg)); filter: none; }
+  100% { transform: none; filter: none; }
+}
+.wb-anim-hurt:has(.wb-live) { animation-name: wb-hurt-live; }
+@keyframes wb-hurt-live {
+  0% { transform: none; filter: none; }
+  16% { transform: translateX(calc(var(--wb-dir, 1) * -10%)); filter: brightness(1.8) sepia(1) saturate(6) hue-rotate(-40deg); }
+  45% { transform: translateX(calc(var(--wb-dir, 1) * -8%)); filter: brightness(1.2) sepia(0.4) saturate(3) hue-rotate(-40deg); }
+  60% { filter: none; }
+  100% { transform: none; filter: none; }
+}
+
+.wb-anim-heal { animation: wb-heal 700ms ease-out; }
+@keyframes wb-heal {
+  0%, 100% { filter: none; }
+  40% { filter: drop-shadow(0 0 16px #7bff9a) brightness(1.25); transform: translateY(-4%); }
+}
+
+.wb-anim-dodge { animation: wb-dodge 500ms ease-out; }
+@keyframes wb-dodge {
+  0%, 100% { transform: none; opacity: 1; }
+  35% { transform: translateX(calc(var(--wb-dir, 1) * -30%)) skewX(calc(var(--wb-dir, 1) * -12deg)); opacity: 0.45; }
+}
+.wb-actor-enemy .wb-anim-dodge { --wb-dir: -1; }
+
+.wb-anim-die { animation: wb-die 900ms ease-in forwards; }
+@keyframes wb-die {
+  0% { transform: none; opacity: 1; filter: none; }
+  25% { transform: translateY(-6%) rotate(-6deg); filter: brightness(2); }
+  100% { transform: translateY(18%) rotate(12deg) scale(0.7); opacity: 0; filter: grayscale(1); }
+}
+
+/* a live 3D character falls over by itself; it only has to fade away */
+.wb-anim-die:has(.wb-live) { animation-name: wb-die-live; }
+@keyframes wb-die-live {
+  0% { opacity: 1; filter: none; }
+  12% { filter: brightness(1.8); }
+  25% { filter: none; }
+  72% { opacity: 1; filter: grayscale(0.5); }
+  100% { opacity: 0; filter: grayscale(1); }
+}
+
+.wb-enter, .wb-anim-enter { animation: wb-enter 600ms cubic-bezier(.2,1.2,.4,1) both; }
+
+/* ---------- walking to the next enemy (length: WALK_MS in BattleScreen.tsx) ---------- */
+/*
+ * Pip stays put and walks on the spot. The land and the enemy are two layers that travel two scene
+ * widths to the left together, so the enemy starts far outside the scene and comes in with the ground.
+ */
+.wb-travel { animation: wb-travel var(--wb-walk-ms, 3s) cubic-bezier(.35,.35,.6,1) both; }
+@keyframes wb-travel {
+  from { transform: translateX(100%); }
+  to { transform: none; }
+}
+/*
+ * 1px wider than the scene, so no gap shows between panes. Each pane gets its own layer: without it, WebKit
+ * (Safari, and every browser on iPhone) stops drawing the land while it travels and shows the page behind.
+ */
+.wb-pane { position: absolute; top: 0; bottom: 0; width: calc(100% + 1px); will-change: transform; }
+.wb-pane[data-mirror="true"] > svg { transform: scaleX(-1); }
+/* pebbles on the road, so the ground visibly moves in every land */
+.wb-road {
+  position: absolute;
+  inset: auto 0 0 -200%;
+  height: 13%;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 12px 60%, rgb(0 0 0 / 0.28) 2px, transparent 2.5px),
+    radial-gradient(circle at 44px 30%, rgb(255 255 255 / 0.22) 1.5px, transparent 2px),
+    linear-gradient(90deg, rgb(0 0 0 / 0.16) 0 14px, transparent 14px);
+  background-size: 64px 100%, 64px 100%, 90px 2px;
+  background-position: 0 0, 0 0, 0 75%;
+  background-repeat: repeat-x;
+  animation: wb-road var(--wb-walk-ms, 3s) linear both;
+}
+@keyframes wb-road {
+  0%, 85% { opacity: 1; }
+  100% { opacity: 0; }
+}
+/* walking bob for Pip and the pet */
+.wb-walk { animation: wb-walk 300ms ease-in-out infinite; transform-origin: 50% 100%; }
+.wb-walk-pet { animation-delay: -150ms; }
+/* live 3D characters walk with their legs */
+.wb-walk:has(.wb-live) { animation: none; }
+@keyframes wb-walk {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-5%) rotate(2deg); }
+}
+.wb-dust {
+  position: absolute;
+  left: 8%;
+  bottom: 2%;
+  width: 22%;
+  height: 12%;
+  border-radius: 999px;
+  background: radial-gradient(ellipse, rgb(255 248 230 / 0.6), transparent 70%);
+  animation: wb-dust 300ms ease-out infinite;
+  pointer-events: none;
+}
+@keyframes wb-dust {
+  from { transform: translateX(0) scale(0.6); opacity: 0.9; }
+  to { transform: translateX(-60%) scale(1.3); opacity: 0; }
+}
+@keyframes wb-enter {
+  from { transform: translateX(60%) scale(0.8); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+
+/* ---------- floating text ---------- */
+.wb-float {
+  position: absolute;
+  pointer-events: none;
+  font-weight: 900;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  -webkit-text-stroke: 1.5px var(--wb-ink);
+  paint-order: stroke fill;
+  text-shadow: 0 3px 0 var(--wb-ink);
+  animation: wb-float-up 1.25s ease-out forwards;
+}
+@keyframes wb-float-up {
+  0% { opacity: 0; transform: translate(-50%, 10px) scale(0.6); }
+  15% { opacity: 1; transform: translate(-50%, -4px) scale(1.15); }
+  30% { transform: translate(-50%, -10px) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -52px) scale(1); }
+}
+
+/* ---------- bars ---------- */
+.wb-hp {
+  position: relative;
+  height: 0.85rem;
+  border-radius: 999px;
+  border: 2px solid var(--wb-ink);
+  background: #3a2a2a;
+  overflow: hidden;
+}
+.wb-hp > span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 999px;
+  transition: width 420ms ease;
+}
+
+.wb-banner { animation: wb-banner 1.8s ease-in-out forwards; }
+@keyframes wb-banner {
+  0% { opacity: 0; transform: scale(1.6); }
+  15% { opacity: 1; transform: scale(1); }
+  80% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.95); }
+}
+
+.wb-pop { animation: wb-pop 320ms cubic-bezier(.2,1.4,.5,1) both; }
+@keyframes wb-pop {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+.wb-pulse { animation: wb-pulse 1.4s ease-in-out infinite; }
+@keyframes wb-pulse {
+  0%, 100% { box-shadow: 0 4px 0 var(--wb-ink), 0 0 0 0 rgb(255 216 74 / 0.7); }
+  50% { box-shadow: 0 4px 0 var(--wb-ink), 0 0 0 8px rgb(255 216 74 / 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wb-body, .wb-floating .wb-body, .wb-pulse { animation: none; }
+
+  .wb-poisoned, .wb-bleed span, .wb-shield, .wb-ice, .wb-ice .wb-ice-shine { animation: none; }
+  .wb-travel, .wb-road, .wb-walk, .wb-dust, .wb-anim-enter { animation: none; }
+  .wb-travel-enemy { animation: wb-fade 300ms ease both; }
+  .wb-globe-marker[data-state="current"]::after { animation: none; }
+  .wb-crit-burst, .wb-pierce-beam, .wb-pierce i { animation-duration: 1ms; }
+  .wb-venom-puff, .wb-venom-drop, .wb-frost-puff, .wb-frost-flake { display: none; }
+}
+@keyframes wb-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

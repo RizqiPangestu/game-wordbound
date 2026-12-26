@@ -1,0 +1,778 @@
+{
+  "enemy/alleycat": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/amoeba": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/angler": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/ashgolem": {
+    "shadow": 50,
+    "floating": false
+  },
+  "enemy/bacillus": {
+    "shadow": 30,
+    "floating": true
+  },
+  "enemy/bat": {
+    "shadow": 30,
+    "floating": true
+  },
+  "enemy/beetle": {
+    "shadow": 40,
+    "floating": false
+  },
+  "enemy/bogfrog": {
+    "shadow": 44,
+    "floating": false
+  },
+  "enemy/bonerat": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/bruiser": {
+    "shadow": 50,
+    "floating": false
+  },
+  "enemy/cactus": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/captain": {
+    "shadow": 46,
+    "floating": false
+  },
+  "enemy/cinderdrake": {
+    "shadow": 54,
+    "floating": false
+  },
+  "enemy/clockmaster": {
+    "shadow": 52,
+    "floating": false
+  },
+  "enemy/cloudram": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/colony": {
+    "shadow": 46,
+    "floating": false
+  },
+  "enemy/cottoncloud": {
+    "shadow": 30,
+    "floating": true
+  },
+  "enemy/crab": {
+    "shadow": 44,
+    "floating": false
+  },
+  "enemy/crook": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/cuckoo": {
+    "shadow": 30,
+    "floating": true
+  },
+  "enemy/cupcake": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/cyclops": {
+    "shadow": 40,
+    "floating": false
+  },
+  "enemy/drone": {
+    "shadow": 30,
+    "floating": true
+  },
+  "enemy/fireimp": {
+    "shadow": 26,
+    "floating": true
+  },
+  "enemy/frostsprite": {
+    "shadow": 26,
+    "floating": true
+  },
+  "enemy/gargoyle": {
+    "shadow": 44,
+    "floating": false
+  },
+  "enemy/gator": {
+    "shadow": 44,
+    "floating": false
+  },
+  "enemy/gearmouse": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/germ": {
+    "shadow": 28,
+    "floating": false
+  },
+  "enemy/gingerbread": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/glitchbot": {
+    "shadow": 28,
+    "floating": false
+  },
+  "enemy/golem": {
+    "shadow": 46,
+    "floating": false
+  },
+  "enemy/goon": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/gorilla": {
+    "shadow": 46,
+    "floating": false
+  },
+  "enemy/guard": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/gummybear": {
+    "shadow": 30,
+    "floating": false
+  },
+  "enemy/hackerrat": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/harpy": {
+    "shadow": 26,
+    "floating": true
+  },
+  "enemy/hydra": {
+    "shadow": 46,
+    "floating": false
+  },
+  "enemy/icewolf": {
+    "shadow": 44,
+    "floating": false
+  },
+  "enemy/jackal": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/jellyfish": {
+    "shadow": 26,
+    "floating": true
+  },
+  "enemy/jester": {
+    "shadow": 32,
+    "floating": false
+  },
+  "enemy/kitebandit": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/lanterneel": {
+    "shadow": 42,
+    "floating": false
+  },
+  "enemy/lavahound": {
+    "shadow": 46,
+    "floating": false
+  },
+  "enemy/leviathan": {
+    "shadow": 54,
+    "floating": false
+  },
+  "enemy/lich": {
+    "shadow": 44,
+    "floating": false
+  },
+  "enemy/lollyknight": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/mage": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/magmaslug": {
+    "shadow": 44,
+    "floating": false
+  },
+  "enemy/mainframe": {
+    "shadow": 54,
+    "floating": false
+  },
+  "enemy/medusa": {
+    "shadow": 30,
+    "floating": false
+  },
+  "enemy/minotaur": {
+    "shadow": 40,
+    "floating": false
+  },
+  "enemy/monkey": {
+    "shadow": 30,
+    "floating": false
+  },
+  "enemy/mummy": {
+    "shadow": 32,
+    "floating": false
+  },
+  "enemy/nightmayor": {
+    "shadow": 50,
+    "floating": false
+  },
+  "enemy/octopus": {
+    "shadow": 40,
+    "floating": false
+  },
+  "enemy/parrot": {
+    "shadow": 28,
+    "floating": false
+  },
+  "enemy/pendulumknight": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/penguin": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/pixelghost": {
+    "shadow": 26,
+    "floating": true
+  },
+  "enemy/puffer": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/salamander": {
+    "shadow": 46,
+    "floating": false
+  },
+  "enemy/satyr": {
+    "shadow": 30,
+    "floating": false
+  },
+  "enemy/scorpion": {
+    "shadow": 44,
+    "floating": false
+  },
+  "enemy/shadowking": {
+    "shadow": 50,
+    "floating": false
+  },
+  "enemy/shark": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/skeleton": {
+    "shadow": 30,
+    "floating": false
+  },
+  "enemy/snowhare": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/snowman": {
+    "shadow": 40,
+    "floating": false
+  },
+  "enemy/sphinx": {
+    "shadow": 54,
+    "floating": false
+  },
+  "enemy/spider": {
+    "shadow": 44,
+    "floating": false
+  },
+  "enemy/spore": {
+    "shadow": 30,
+    "floating": false
+  },
+  "enemy/stormmonk": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/stormtitan": {
+    "shadow": 52,
+    "floating": false
+  },
+  "enemy/sugarqueen": {
+    "shadow": 52,
+    "floating": false
+  },
+  "enemy/swabbie": {
+    "shadow": 34,
+    "floating": false
+  },
+  "enemy/thunderbird": {
+    "shadow": 28,
+    "floating": true
+  },
+  "enemy/tinsoldier": {
+    "shadow": 32,
+    "floating": false
+  },
+  "enemy/urchin": {
+    "shadow": 36,
+    "floating": false
+  },
+  "enemy/vendingmimic": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/vinesnake": {
+    "shadow": 38,
+    "floating": false
+  },
+  "enemy/virus": {
+    "shadow": 30,
+    "floating": true
+  },
+  "enemy/winddjinn": {
+    "shadow": 22,
+    "floating": true
+  },
+  "enemy/windupbot": {
+    "shadow": 40,
+    "floating": false
+  },
+  "enemy/wisp": {
+    "shadow": 26,
+    "floating": true
+  },
+  "enemy/wyrm": {
+    "shadow": 48,
+    "floating": false
+  },
+  "enemy/yetiking": {
+    "shadow": 54,
+    "floating": false
+  },
+  "enemy/zombie": {
+    "shadow": 32,
+    "floating": false
+  },
+  "hero/bodo": {
+    "shadow": 30,
+    "floating": false
+  },
+  "hero/bodo-twin": {
+    "shadow": 30,
+    "floating": false
+  },
+  "hero/bruna": {
+    "shadow": 30,
+    "floating": false
+  },
+  "hero/bruna-twin": {
+    "shadow": 30,
+    "floating": false
+  },
+  "hero/luma": {
+    "shadow": 30,
+    "floating": false
+  },
+  "hero/luma-twin": {
+    "shadow": 30,
+    "floating": false
+  },
+  "hero/orin": {
+    "shadow": 30,
+    "floating": false
+  },
+  "hero/orin-twin": {
+    "shadow": 30,
+    "floating": false
+  },
+  "hero/pip": {
+    "shadow": 30,
+    "floating": false
+  },
+  "hero/pip-twin": {
+    "shadow": 30,
+    "floating": false
+  },
+  "land/jungle": {
+    "shadow": 34,
+    "floating": false
+  },
+  "pet/bloom": {
+    "shadow": 28,
+    "floating": false
+  },
+  "pet/pocket": {
+    "shadow": 24,
+    "floating": false
+  },
+  "pet/sparky": {
+    "shadow": 22,
+    "floating": true
+  },
+  "portrait/alleycat": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/amoeba": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/angler": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/ashgolem": {
+    "shadow": 50,
+    "floating": false
+  },
+  "portrait/bacillus": {
+    "shadow": 30,
+    "floating": true
+  },
+  "portrait/bat": {
+    "shadow": 30,
+    "floating": true
+  },
+  "portrait/beetle": {
+    "shadow": 40,
+    "floating": false
+  },
+  "portrait/bogfrog": {
+    "shadow": 44,
+    "floating": false
+  },
+  "portrait/bonerat": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/bruiser": {
+    "shadow": 50,
+    "floating": false
+  },
+  "portrait/cactus": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/captain": {
+    "shadow": 46,
+    "floating": false
+  },
+  "portrait/cinderdrake": {
+    "shadow": 54,
+    "floating": false
+  },
+  "portrait/clockmaster": {
+    "shadow": 52,
+    "floating": false
+  },
+  "portrait/cloudram": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/colony": {
+    "shadow": 46,
+    "floating": false
+  },
+  "portrait/cottoncloud": {
+    "shadow": 30,
+    "floating": true
+  },
+  "portrait/crab": {
+    "shadow": 44,
+    "floating": false
+  },
+  "portrait/crook": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/cuckoo": {
+    "shadow": 30,
+    "floating": true
+  },
+  "portrait/cupcake": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/cyclops": {
+    "shadow": 40,
+    "floating": false
+  },
+  "portrait/drone": {
+    "shadow": 30,
+    "floating": true
+  },
+  "portrait/fireimp": {
+    "shadow": 26,
+    "floating": true
+  },
+  "portrait/frostsprite": {
+    "shadow": 26,
+    "floating": true
+  },
+  "portrait/gargoyle": {
+    "shadow": 44,
+    "floating": false
+  },
+  "portrait/gator": {
+    "shadow": 44,
+    "floating": false
+  },
+  "portrait/gearmouse": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/germ": {
+    "shadow": 28,
+    "floating": false
+  },
+  "portrait/gingerbread": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/glitchbot": {
+    "shadow": 28,
+    "floating": false
+  },
+  "portrait/golem": {
+    "shadow": 46,
+    "floating": false
+  },
+  "portrait/goon": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/gorilla": {
+    "shadow": 46,
+    "floating": false
+  },
+  "portrait/guard": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/gummybear": {
+    "shadow": 30,
+    "floating": false
+  },
+  "portrait/hackerrat": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/harpy": {
+    "shadow": 26,
+    "floating": true
+  },
+  "portrait/hydra": {
+    "shadow": 46,
+    "floating": false
+  },
+  "portrait/icewolf": {
+    "shadow": 44,
+    "floating": false
+  },
+  "portrait/jackal": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/jellyfish": {
+    "shadow": 26,
+    "floating": true
+  },
+  "portrait/jester": {
+    "shadow": 32,
+    "floating": false
+  },
+  "portrait/kitebandit": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/lanterneel": {
+    "shadow": 42,
+    "floating": false
+  },
+  "portrait/lavahound": {
+    "shadow": 46,
+    "floating": false
+  },
+  "portrait/leviathan": {
+    "shadow": 54,
+    "floating": false
+  },
+  "portrait/lich": {
+    "shadow": 44,
+    "floating": false
+  },
+  "portrait/lollyknight": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/mage": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/magmaslug": {
+    "shadow": 44,
+    "floating": false
+  },
+  "portrait/mainframe": {
+    "shadow": 54,
+    "floating": false
+  },
+  "portrait/medusa": {
+    "shadow": 30,
+    "floating": false
+  },
+  "portrait/minotaur": {
+    "shadow": 40,
+    "floating": false
+  },
+  "portrait/monkey": {
+    "shadow": 30,
+    "floating": false
+  },
+  "portrait/mummy": {
+    "shadow": 32,
+    "floating": false
+  },
+  "portrait/nightmayor": {
+    "shadow": 50,
+    "floating": false
+  },
+  "portrait/octopus": {
+    "shadow": 40,
+    "floating": false
+  },
+  "portrait/parrot": {
+    "shadow": 28,
+    "floating": false
+  },
+  "portrait/pendulumknight": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/penguin": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/pixelghost": {
+    "shadow": 26,
+    "floating": true
+  },
+  "portrait/puffer": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/salamander": {
+    "shadow": 46,
+    "floating": false
+  },
+  "portrait/satyr": {
+    "shadow": 30,
+    "floating": false
+  },
+  "portrait/scorpion": {
+    "shadow": 44,
+    "floating": false
+  },
+  "portrait/shadowking": {
+    "shadow": 50,
+    "floating": false
+  },
+  "portrait/shark": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/skeleton": {
+    "shadow": 30,
+    "floating": false
+  },
+  "portrait/snowhare": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/snowman": {
+    "shadow": 40,
+    "floating": false
+  },
+  "portrait/sphinx": {
+    "shadow": 54,
+    "floating": false
+  },
+  "portrait/spider": {
+    "shadow": 44,
+    "floating": false
+  },
+  "portrait/spore": {
+    "shadow": 30,
+    "floating": false
+  },
+  "portrait/stormmonk": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/stormtitan": {
+    "shadow": 52,
+    "floating": false
+  },
+  "portrait/sugarqueen": {
+    "shadow": 52,
+    "floating": false
+  },
+  "portrait/swabbie": {
+    "shadow": 34,
+    "floating": false
+  },
+  "portrait/thunderbird": {
+    "shadow": 28,
+    "floating": true
+  },
+  "portrait/tinsoldier": {
+    "shadow": 32,
+    "floating": false
+  },
+  "portrait/urchin": {
+    "shadow": 36,
+    "floating": false
+  },
+  "portrait/vendingmimic": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/vinesnake": {
+    "shadow": 38,
+    "floating": false
+  },
+  "portrait/virus": {
+    "shadow": 30,
+    "floating": true
+  },
+  "portrait/winddjinn": {
+    "shadow": 22,
+    "floating": true
+  },
+  "portrait/windupbot": {
+    "shadow": 40,
+    "floating": false
+  },
+  "portrait/wisp": {
+    "shadow": 26,
+    "floating": true
+  },
+  "portrait/wyrm": {
+    "shadow": 48,
+    "floating": false
+  },
+  "portrait/yetiking": {
+    "shadow": 54,
+    "floating": false
+  },
+  "portrait/zombie": {
+    "shadow": 32,
+    "floating": false
+  }
+}

@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "./wordbound.css";
+
+html {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+body {
+  margin: 0;
+  background: #120e16;
+  font-family: Arial, Helvetica, sans-serif;
+}
